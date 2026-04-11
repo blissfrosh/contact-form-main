@@ -1,0 +1,53 @@
+body{
+    background-color: hsl(148, 38%, 91%) ;
+    display: flex;
+    justify-content: center;
+}
+.container{
+    background-color: white;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    padding-inline: 30px;
+    border-radius: 5px;
+    margin-block:50px;
+    
+    
+    
+}
+.g{
+    display: flex;
+    gap: 3px;
+}
+.f{
+   width: 350px; 
+}
+.a{
+    text-align: center;
+    padding-block: 3px;
+}
+.b{
+    width: 350px;
+    height: 50px;
+
+}
+.c{
+   width: 5px; 
+   
+}
+h3{
+   background-color: hsl(169, 82%, 27%) ; 
+   width: 360px;
+   text-align: center;
+   padding-block: 5px;
+   border-radius: 5px;
+}
+.aa{
+    display: flex;
+    gap: 3px;
+}
+.d{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
